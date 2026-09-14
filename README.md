@@ -3,4 +3,4 @@ I'm Jay, a self-taught developer passionate about software engineering. I'm cons
 - I’m currently working on an automatic video editing app, which combines my love for both content creation and UI/UX design using JavaScript and React. 
 - I’m currently experimenting with Java and AI tools to expand my skillset and explore new areas of software engineering.
 - I’m always looking for collaboration opportunities!
-  - Send me your ideas over at jaydevhq@gmail.com and we can have a chat!
+- Send me your ideas over at jaydevhq@gmail.com and we can have a chat!
