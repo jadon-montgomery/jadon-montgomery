@@ -6,7 +6,7 @@ My projects focus highly involved frontend logic &ndash; React, JavaScript, Tail
 
 My backend work primarily consists of user authentication, multithreading, and performance adjustments. 
 
-I'm constantly learning new technologies through new and exciting projects, but my favorite so far is m [portfolio page](https://jaydevhq.com/), where I get to experiment with frontend styles and animations. 
+I'm constantly learning new technologies through new and exciting projects, but my favorite so far is my [portfolio page](https://jaydevhq.com/), where I get to experiment with frontend styles and animations. 
 
 I’m currently experimenting with an automatic video editing app, which combines my love for both content creation and UI/UX design using JavaScript and React. 
 
