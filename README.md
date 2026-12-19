@@ -12,7 +12,7 @@ I'm constantly learning new technologies through new and exciting projects, but 
 
 I’m currently experimenting with an automatic video editing app, which combines my love for both content creation and UI/UX design using JavaScript and React. 
 
-FunFacts:
+Fun Facts:
 -----
 - I love being a night owl on weekends
 - Sonic Unleashed is my favorite video game
