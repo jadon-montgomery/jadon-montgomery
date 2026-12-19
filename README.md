@@ -1,6 +1,17 @@
 ## Howdy!
-I'm Jay, a self-taught developer passionate about software engineering. I'm constantly experimenting and learning through new and exciting projects, and pushing my limits to grow in the field. My goal is to take on increasingly advanced development challenges.
-- I’m currently working on an automatic video editing app, which combines my love for both content creation and UI/UX design using JavaScript and React. 
-- I’m currently experimenting with Java and AI tools to expand my skillset and explore new areas of software engineering.
-- I’m always looking for collaboration opportunities!
-- Send me your ideas over at jaydevhq@gmail.com and we can have a chat!
+
+I'm Jadon, a self-taught software engineer. 
+
+My projects focus highly involved frontend logic -- React, JavaScript, TailwindCSS, and clean animation with Framer Motion. 
+
+My backend work primarily consists of user authentication, multithreading, and performance adjustments. 
+
+I'm constantly learning new technologies through new and exciting projects, but my favorite so far is m [portfolio page](https://jaydevhq.com/), where I get to experiment with frontend styles and animations. 
+
+I’m currently experimenting with an automatic video editing app, which combines my love for both content creation and UI/UX design using JavaScript and React. 
+-----
+FunFacts:
+
+- I love being a night owl on weekends
+- Sonic Unleashed is my favorite video game
+- Hobbies: video games, music production, digital art
