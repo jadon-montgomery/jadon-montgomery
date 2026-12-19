@@ -9,9 +9,9 @@ My backend work primarily consists of user authentication, multithreading, and p
 I'm constantly learning new technologies through new and exciting projects, but my favorite so far is m [portfolio page](https://jaydevhq.com/), where I get to experiment with frontend styles and animations. 
 
 I’m currently experimenting with an automatic video editing app, which combines my love for both content creation and UI/UX design using JavaScript and React. 
------
-FunFacts:
 
+FunFacts:
+-----
 - I love being a night owl on weekends
 - Sonic Unleashed is my favorite video game
 - Hobbies: video games, music production, digital art
