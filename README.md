@@ -2,7 +2,7 @@
 
 I'm Jadon, a self-taught software engineer. 
 
-My projects focus highly involved frontend logic &ndash React, JavaScript, TailwindCSS, and clean animation with Framer Motion. 
+My projects focus highly involved frontend logic &ndash; React, JavaScript, TailwindCSS, and clean animation with Framer Motion. 
 
 My backend work primarily consists of user authentication, multithreading, and performance adjustments. 
 
