@@ -14,4 +14,4 @@ FunFacts:
 -----
 - I love being a night owl on weekends
 - Sonic Unleashed is my favorite video game
-- Hobbies: video games, music production, digital art
+- Hobbies: gaming, game dev, music production, digital art
