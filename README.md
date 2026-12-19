@@ -1,4 +1,4 @@
-## Howdy!
+## Howdy! 🙋‍♂️
 
 I'm Jadon, a self-taught software engineer. 
 
