@@ -1,6 +1,8 @@
 ## Howdy! 🙋‍♂️
 
-I'm Jadon, a self-taught software engineer. 
+I'm Jadon, a passionate software engineer who innovates in creative spaces.
+
+I started self-taught and now attend UGA to deepen my knowledge in computer science. 
 
 My projects focus highly involved frontend logic &ndash; React, JavaScript, TailwindCSS, and clean animation with Framer Motion. 
 
